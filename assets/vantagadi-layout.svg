@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="640" viewBox="0 0 1040 640" role="img" aria-labelledby="title desc">
+<title id="title">90’s Vantagadi: welcome and navigation layout study</title><desc id="desc">Reconstructed wireframe of the development screen, annotated to explain restaurant identity, direct menu access, language choice and optional clay-pot interaction.</desc>
+<rect width="1040" height="640" fill="#fcfcfc"/>
+<g font-family="Arial, sans-serif" fill="#262626">
+<text x="32" y="38" font-size="20">A welcome with a way forward</text><text x="32" y="62" font-size="13" fill="#666">Explanatory wireframe reconstructed from the development preview</text>
+<rect x="32" y="88" width="632" height="496" rx="8" fill="white" stroke="#b6bdb8"/>
+<path d="M32 170H664" stroke="#b6bdb8"/>
+<circle cx="78" cy="129" r="24" fill="#f3f5f3" stroke="#969f99"/><text x="78" y="134" font-size="11" text-anchor="middle">Logo</text>
+<text x="181" y="135" font-size="13">Our kitchen</text><path d="M181 145H247" stroke="#365844" stroke-width="2"/><text x="270" y="135" font-size="13">Menu</text><text x="331" y="135" font-size="13" fill="#666">Staff preview</text>
+<rect x="527" y="111" width="111" height="35" rx="17" fill="#f3f5f3" stroke="#b6bdb8"/><text x="548" y="133" font-size="12">English</text><path d="m616 126 5 5 5-5" fill="none" stroke="#666"/>
+<rect x="49" y="188" width="598" height="341" rx="3" fill="#f3f5f3"/>
+<text x="67" y="219" font-size="11" fill="#666">Restaurant location</text>
+<text x="67" y="259" font-size="28">A little nostalgia.</text><text x="67" y="294" font-size="28">A lot of flavour.</text>
+<path d="M67 326H298M67 338H279M67 350H248" stroke="#b6bdb8" stroke-width="5"/>
+<rect x="67" y="379" width="193" height="47" rx="24" fill="white" stroke="#365844" stroke-width="1.5"/><text x="88" y="407" font-size="14">Explore the menu</text>
+<text x="67" y="474" font-size="11" fill="#666">Table reference / short welcome</text>
+<ellipse cx="490" cy="428" rx="110" ry="25" fill="#e9eee9"/>
+<path d="M420 312C416 351 424 402 490 410C556 402 564 351 560 312Z" fill="#e9eee9" stroke="#969f99" stroke-width="2"/><ellipse cx="490" cy="312" rx="73" ry="18" fill="#fcfcfc" stroke="#969f99" stroke-width="2"/><ellipse cx="490" cy="293" rx="12" ry="5" fill="#e9eee9" stroke="#969f99"/><path d="M560 336C605 325 598 373 563 364" fill="none" stroke="#969f99" stroke-width="5"/>
+<text x="490" y="455" font-size="11" text-anchor="middle" fill="#666">Clay-pot interaction</text>
+<rect x="515" y="472" width="111" height="32" rx="16" fill="white" stroke="#969f99"/><text x="537" y="493" font-size="11">Lift the lid +</text>
+<text x="348" y="562" font-size="12" text-anchor="middle" fill="#666">Short brand statement</text>
+<g fill="#365844" stroke="#365844" stroke-width="1.5"><path d="M639 129H691V125H708" fill="none"/><circle cx="639" cy="129" r="4"/><path d="M261 402H335V278H708" fill="none"/><circle cx="261" cy="402" r="4"/><path d="M625 489H688V438H708" fill="none"/><circle cx="625" cy="489" r="4"/></g>
+<text x="724" y="128" font-size="17" fill="#365844">Keep navigation visible</text><text x="724" y="155" font-size="14" fill="#666"><tspan x="724">Menu and language choice</tspan><tspan x="724" dy="21">remain separate from the</tspan><tspan x="724" dy="21">interactive introduction.</tspan></text>
+<text x="724" y="281" font-size="17" fill="#365844">Give the story a next step</text><text x="724" y="308" font-size="14" fill="#666"><tspan x="724">The menu action sits beside</tspan><tspan x="724" dy="21">the restaurant story, where</tspan><tspan x="724" dy="21">the visitor can choose it.</tspan></text>
+<text x="724" y="441" font-size="17" fill="#365844">Make exploration optional</text><text x="724" y="468" font-size="14" fill="#666"><tspan x="724">Turning the pot or lifting</tspan><tspan x="724" dy="21">its lid should never be</tspan><tspan x="724" dy="21">required to reach the food.</tspan></text>
+<text x="32" y="616" font-size="12" fill="#666">Design rationale, not a usability finding. Menu access and language discovery still need testing.</text>
+</g></svg>
